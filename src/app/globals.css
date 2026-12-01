@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivoire: #f6f1e7;
+  --color-indigo: #1e2a5a;
+  --color-encre: #111111;
+  --color-or: #b08a4f;
+  --color-terracotta: #a65a3a;
+  --color-vert: #2f5d50;
+  --color-sable: #d8cbb8;
+  --color-brique: #8c2f1b;
+
+  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-ivoire);
+    color: var(--color-encre);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.05;
+  }
+
+  ::selection {
+    background: var(--color-indigo);
+    color: var(--color-ivoire);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-or);
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 90rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .container-page {
+      padding-inline: 4rem;
+    }
+  }
+
+  .label {
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  .titre-fluide {
+    font-size: clamp(2.5rem, 7vw, 6.5rem);
+    line-height: 0.98;
+  }
+
+  .titre-section {
+    font-size: clamp(2rem, 4.5vw, 3.75rem);
+    line-height: 1.02;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0.85rem 1.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    transition:
+      background-color 250ms ease-out,
+      color 250ms ease-out,
+      border-color 250ms ease-out;
+  }
+
+  .btn-primary {
+    background-color: var(--color-indigo);
+    color: var(--color-ivoire);
+    border: 1px solid var(--color-indigo);
+  }
+
+  .btn-primary:hover {
+    background-color: #2b3a78;
+    border-color: #2b3a78;
+  }
+
+  .btn-outline {
+    background-color: transparent;
+    color: var(--color-indigo);
+    border: 1px solid color-mix(in srgb, var(--color-indigo) 45%, transparent);
+  }
+
+  .btn-outline:hover {
+    background-color: var(--color-indigo);
+    color: var(--color-ivoire);
+  }
+
+  .btn-clair {
+    background-color: var(--color-ivoire);
+    color: var(--color-indigo);
+    border: 1px solid var(--color-ivoire);
+  }
+
+  .btn-clair:hover {
+    background-color: transparent;
+    color: var(--color-ivoire);
+  }
+
+  .btn-or {
+    background-color: var(--color-or);
+    color: var(--color-encre);
+    border: 1px solid var(--color-or);
+  }
+
+  .btn-or:hover {
+    background-color: #c39d61;
+  }
+
+  .lien-souligne {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.15rem;
+  }
+
+  .lien-souligne::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 300ms ease-out;
+  }
+
+  .lien-souligne:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition:
+      opacity 750ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .filet {
+    height: 1px;
+    background: color-mix(in srgb, var(--color-indigo) 18%, transparent);
+  }
+
+  .filet-or {
+    height: 1px;
+    background: color-mix(in srgb, var(--color-or) 55%, transparent);
+  }
+
+  .carte-modele img {
+    transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .carte-modele:hover img {
+    transform: scale(1.035);
+  }
+
+  .champ {
+    width: 100%;
+    border: 1px solid color-mix(in srgb, var(--color-indigo) 20%, transparent);
+    background: transparent;
+    padding: 0.9rem 0;
+    font-size: 1rem;
+    color: var(--color-encre);
+    border-radius: 0;
+  }
+
+  .champ:focus {
+    outline: none;
+    border-color: var(--color-or);
+  }
+
+  .champ::placeholder {
+    color: color-mix(in srgb, var(--color-encre) 40%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .carte-modele img {
+    transition: none;
+  }
+}

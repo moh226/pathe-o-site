@@ -1,0 +1,145 @@
+// Prototype Pathé'O : SQLite pour la démo, PostgreSQL en production.
+// Aucun CMS, aucun service payant.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Modele {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  nom         String
+  description String
+  histoire    String?
+  categorie   String // femme, homme, unisexe
+  type        String
+  matiere     String?
+  prix        Int?
+  image       String
+  vedette     Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  medias Media[]
+  favoris Favori[]
+  lignes  LigneCommande[]
+}
+
+model Media {
+  id       String @id @default(cuid())
+  modeleId String
+  modele   Modele @relation(fields: [modeleId], references: [id], onDelete: Cascade)
+  url      String
+  alt      String
+  ordre    Int    @default(0)
+}
+
+model Favori {
+  id        String   @id @default(cuid())
+  modeleId  String
+  modele    Modele   @relation(fields: [modeleId], references: [id], onDelete: Cascade)
+  session   String
+  createdAt DateTime @default(now())
+
+  @@unique([modeleId, session])
+}
+
+model Atelier {
+  id        String  @id @default(cuid())
+  slug      String  @unique
+  ville     String
+  pays      String
+  adresse   String
+  telephone String?
+  email     String?
+  horaires  String?
+  image     String?
+  ordre     Int     @default(0)
+}
+
+model Chapitre {
+  id    String  @id @default(cuid())
+  annee Int
+  titre String
+  texte String
+  image String?
+  ordre Int
+}
+
+model Journal {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  titre     String
+  extrait   String
+  contenu   String
+  image     String?
+  date      DateTime
+  categorie String?
+}
+
+model Presse {
+  id       String    @id @default(cuid())
+  titre    String
+  media    String
+  url      String
+  date     DateTime?
+  rubrique String?
+  extrait  String?
+}
+
+model Personnalite {
+  id       String  @id @default(cuid())
+  nom      String
+  contexte String?
+  image    String
+  credit   String?
+  ordre    Int     @default(0)
+}
+
+model Slide {
+  id        String  @id @default(cuid())
+  image     String
+  titre     String
+  sousTitre String?
+  ordre     Int     @default(0)
+}
+
+model Commande {
+  id        String   @id @default(cuid())
+  reference String   @unique
+  nom       String
+  email     String
+  telephone String?
+  pays      String?
+  total     Int
+  statut    String   @default("en_attente")
+  createdAt DateTime @default(now())
+
+  lignes LigneCommande[]
+}
+
+model LigneCommande {
+  id         String  @id @default(cuid())
+  commandeId String
+  commande   Commande @relation(fields: [commandeId], references: [id], onDelete: Cascade)
+  modeleId   String?
+  modele     Modele? @relation(fields: [modeleId], references: [id])
+  nom        String
+  prix       Int
+  taille     String?
+  quantite   Int     @default(1)
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  nom       String
+  email     String
+  telephone String?
+  sujet     String?
+  message   String
+  createdAt DateTime @default(now())
+}

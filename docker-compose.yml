@@ -1,0 +1,75 @@
+services:
+  # Stockage de fichiers compatible S3.
+  # RustFS remplace MinIO, dont les images ne sont plus publiées.
+  # Si votre Silo expose la même API S3, remplacez simplement l'image
+  # et les variables RUSTFS_* par celles de Silo.
+  silo:
+    image: rustfs/rustfs:latest
+    command: ["/data"]
+    environment:
+      RUSTFS_ACCESS_KEY: ${SILO_ACCESS_KEY:-patheo}
+      RUSTFS_SECRET_KEY: ${SILO_SECRET_KEY:-patheo-demo}
+      RUSTFS_ADDRESS: ":9000"
+      RUSTFS_CONSOLE_ADDRESS: ":9001"
+      RUSTFS_CONSOLE_ENABLE: "true"
+      RUSTFS_OBS_LOGGER_LEVEL: "error"
+      RUSTFS_OBS_LOG_DIRECTORY: "/var/log/rustfs/"
+    # Ports 9010/9011 pour ne pas entrer en conflit avec un MinIO ou un Silo
+    # déjà installé sur la machine (port 9000 par défaut).
+    ports:
+      - "9010:9000"
+      - "9011:9001"
+    volumes:
+      - silo-data:/data
+      - silo-logs:/var/log/rustfs/
+
+  # Crée les buckets au premier démarrage.
+  silo-init:
+    image: amazon/aws-cli:latest
+    depends_on:
+      - silo
+    environment:
+      AWS_ACCESS_KEY_ID: ${SILO_ACCESS_KEY:-patheo}
+      AWS_SECRET_ACCESS_KEY: ${SILO_SECRET_KEY:-patheo-demo}
+      AWS_DEFAULT_REGION: us-east-1
+    entrypoint: >
+      /bin/sh -c "
+      until aws --endpoint-url http://silo:9000 s3 ls >/dev/null 2>&1; do
+        echo 'Attente de Silo...'; sleep 2;
+      done;
+      aws --endpoint-url http://silo:9000 s3 mb s3://patheo-public || true;
+      aws --endpoint-url http://silo:9000 s3 mb s3://patheo-private || true;
+      aws --endpoint-url http://silo:9000 s3 mb s3://patheo-uploads || true;
+      aws --endpoint-url http://silo:9000 s3api put-bucket-acl --bucket patheo-public --acl public-read || true;
+      echo 'Buckets Silo prêts.';
+      exit 0;
+      "
+
+  # Application Next.js. Profil "app" pour ne pas la démarrer si vous
+  # préférez npm run dev en local.
+  web:
+    profiles: ["app"]
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: "file:/data/patheo.db"
+      SILO_ENDPOINT: "http://silo:9000"
+      SILO_REGION: "us-east-1"
+      SILO_ACCESS_KEY: ${SILO_ACCESS_KEY:-patheo}
+      SILO_SECRET_KEY: ${SILO_SECRET_KEY:-patheo-demo}
+      SILO_BUCKET_PUBLIC: "patheo-public"
+      SILO_BUCKET_PRIVATE: "patheo-private"
+      SILO_BUCKET_UPLOADS: "patheo-uploads"
+      SILO_PUBLIC_URL: "http://localhost:9010/patheo-public"
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-patheo-demo-admin}
+      NEXT_PUBLIC_SITE_URL: "http://localhost:3000"
+    volumes:
+      - app-data:/data
+    depends_on:
+      - silo
+
+volumes:
+  silo-data:
+  silo-logs:
+  app-data:

@@ -1,0 +1,567 @@
+{
+  "modeles": [
+    {
+      "slug": "belle-petite-robe-jeans-pathe-o-119",
+      "nom": "Belle petite Robe Jeans Pathé’O",
+      "categorie": "femme",
+      "type": "Robe",
+      "matiere": "Denim",
+      "image": "/images/modeles/belle-petite-robe-jeans-pathe-o-119.webp",
+      "vedette": true
+    },
+    {
+      "slug": "belle-robe-pagne-tisse-ensemble-pagne-tisse-homme-128",
+      "nom": "Belle robe pagne tissé/ Ensemble pagne tissé homme",
+      "categorie": "unisexe",
+      "type": "Ensemble",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/belle-robe-pagne-tisse-ensemble-pagne-tisse-homme-128.webp",
+      "vedette": true
+    },
+    {
+      "slug": "belle-robe-en-pagne-tisse-fait-main-120",
+      "nom": "Belle robe en pagne tissé fait main",
+      "categorie": "femme",
+      "type": "Robe",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/belle-robe-en-pagne-tisse-fait-main-120.webp",
+      "vedette": true
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-154",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-154.webp",
+      "vedette": true
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-145",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-145.webp",
+      "vedette": true
+    },
+    {
+      "slug": "belle-chemise-en-voile-et-pagne-tisse-fait-main-137",
+      "nom": "Belle chemise en voile et pagne tissé fait main",
+      "categorie": "unisexe",
+      "type": "Chemise",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/belle-chemise-en-voile-et-pagne-tisse-fait-main-137.webp",
+      "vedette": true
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-155",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-155.webp",
+      "vedette": true
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-146",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-146.webp",
+      "vedette": true
+    },
+    {
+      "slug": "ensemble-homme-en-voile-blanc-138",
+      "nom": "Ensemble homme en voile blanc",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/ensemble-homme-en-voile-blanc-138.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-147",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-147.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-voile-dame-chemisier-dame-avec-une-longue-jupe-121",
+      "nom": "Ensemble voile dame (chemisier dame avec une longue jupe)",
+      "categorie": "femme",
+      "type": "Ensemble",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/ensemble-voile-dame-chemisier-dame-avec-une-longue-jupe-121.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-voile-homme-139",
+      "nom": "Ensemble voile homme",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/ensemble-voile-homme-139.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-156",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-156.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-162",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-162.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-157",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-157.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-148",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-148.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-bermuda-pathe-o-en-voile-de-coton-140",
+      "nom": "Ensemble Bermuda Pathé'O en voile de coton",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/ensemble-bermuda-pathe-o-en-voile-de-coton-140.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-149",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-149.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-158",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-158.webp",
+      "vedette": false
+    },
+    {
+      "slug": "chemise-lin-tisse-assortie-d-une-echarpe-141",
+      "nom": "Chemise lin tissé assortie d'une écharpe",
+      "categorie": "unisexe",
+      "type": "Chemise",
+      "matiere": "Lin tissé",
+      "image": "/images/modeles/chemise-lin-tisse-assortie-d-une-echarpe-141.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-pagne-tisse-dame-ensemble-homme-3-pieces-voile-de-coton-122",
+      "nom": "Ensemble pagne tissé dame / Ensemble homme 3 pièces (voile de coton)",
+      "categorie": "unisexe",
+      "type": "Ensemble",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/ensemble-pagne-tisse-dame-ensemble-homme-3-pieces-voile-de-coton-122.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-163",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-163.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-159",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-159.webp",
+      "vedette": false
+    },
+    {
+      "slug": "longue-robe-en-pagne-tisse-129",
+      "nom": "Longue robe en pagne tissé",
+      "categorie": "femme",
+      "type": "Robe",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/longue-robe-en-pagne-tisse-129.webp",
+      "vedette": false
+    },
+    {
+      "slug": "chemise-pathe-o-en-voile-de-coton-assorti-d-une-echarpe-142",
+      "nom": "Chemise Pathé’O en voile de coton assorti d’une écharpe",
+      "categorie": "unisexe",
+      "type": "Chemise",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/chemise-pathe-o-en-voile-de-coton-assorti-d-une-echarpe-142.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-164",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-164.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-151",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-151.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-165",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-165.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-tisse-dame-chemise-en-voile-assortie-d-une-echarpe-123",
+      "nom": "Ensemble tissé Dame / Chemise en voile assortie d'une écharpe",
+      "categorie": "femme",
+      "type": "Ensemble",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/ensemble-tisse-dame-chemise-en-voile-assortie-d-une-echarpe-123.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-160",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-160.webp",
+      "vedette": false
+    },
+    {
+      "slug": "boubou-en-lin-tisse-130",
+      "nom": "Boubou en lin tissé",
+      "categorie": "unisexe",
+      "type": "Boubou",
+      "matiere": "Lin tissé",
+      "image": "/images/modeles/boubou-en-lin-tisse-130.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-dame-pathe-o-161",
+      "nom": "Belle chemise dame Pathé'O",
+      "categorie": "femme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-dame-pathe-o-161.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-166",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-166.webp",
+      "vedette": false
+    },
+    {
+      "slug": "chemise-pathe-o-en-voile-de-coton-144",
+      "nom": "Chemise Pathé’O en voile de coton",
+      "categorie": "unisexe",
+      "type": "Chemise",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/chemise-pathe-o-en-voile-de-coton-144.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-152",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-152.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-petite-robe-en-pagne-tisse-131",
+      "nom": "Belle petite robe en pagne tissé",
+      "categorie": "femme",
+      "type": "Robe",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/belle-petite-robe-en-pagne-tisse-131.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-polo-pathe-o-153",
+      "nom": "Ensemble Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensemble-polo-pathe-o-153.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-robe-froufrou-en-voile-132",
+      "nom": "Belle robe Froufrou en voile",
+      "categorie": "femme",
+      "type": "Robe",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/belle-robe-froufrou-en-voile-132.webp",
+      "vedette": false
+    },
+    {
+      "slug": "robe-4-panneaux-en-voile-ensemble-polo-pathe-o-pantalon-mougouba-assor-124",
+      "nom": "Robe 4 panneaux en voile / Ensemble Polo Pathé'O ( Pantalon Mougouba) assorti d'une écharpe",
+      "categorie": "femme",
+      "type": "Ensemble",
+      "matiere": "Voile de coton",
+      "image": "/images/modeles/robe-4-panneaux-en-voile-ensemble-polo-pathe-o-pantalon-mougouba-assor-124.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-167",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-167.webp",
+      "vedette": false
+    },
+    {
+      "slug": "longue-robe-en-lin-tisse-133",
+      "nom": "Longue robe en lin tissé",
+      "categorie": "femme",
+      "type": "Robe",
+      "matiere": "Lin tissé",
+      "image": "/images/modeles/longue-robe-en-lin-tisse-133.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-168",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-168.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-dame-en-pagne-tisse-134",
+      "nom": "Ensemble dame en pagne tissé",
+      "categorie": "femme",
+      "type": "Ensemble",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/ensemble-dame-en-pagne-tisse-134.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensemble-homme-tisse-mougouba-assorti-d-une-echarpe-125",
+      "nom": "Ensemble homme tissé Mougouba assorti d’une écharpe",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Mougouba",
+      "image": "/images/modeles/ensemble-homme-tisse-mougouba-assorti-d-une-echarpe-125.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-chemise-homme-pathe-o-169",
+      "nom": "Belle Chemise homme Pathé'O",
+      "categorie": "homme",
+      "type": "Chemise",
+      "matiere": "Coton",
+      "image": "/images/modeles/belle-chemise-homme-pathe-o-169.webp",
+      "vedette": false
+    },
+    {
+      "slug": "long-boubou-en-voile-et-pagne-tisse-135",
+      "nom": "Long boubou en voile et pagne tissé",
+      "categorie": "unisexe",
+      "type": "Boubou",
+      "matiere": "Pagne tissé",
+      "image": "/images/modeles/long-boubou-en-voile-et-pagne-tisse-135.webp",
+      "vedette": false
+    },
+    {
+      "slug": "chemises-lin-tisse-assorties-d-une-echarpe-126",
+      "nom": "Chemises lin tissé assorties d'une écharpe",
+      "categorie": "unisexe",
+      "type": "Chemise",
+      "matiere": "Lin tissé",
+      "image": "/images/modeles/chemises-lin-tisse-assorties-d-une-echarpe-126.webp",
+      "vedette": false
+    },
+    {
+      "slug": "belle-longue-robe-en-lin-tisse-136",
+      "nom": "Belle longue robe en lin tissé",
+      "categorie": "femme",
+      "type": "Robe",
+      "matiere": "Lin tissé",
+      "image": "/images/modeles/belle-longue-robe-en-lin-tisse-136.webp",
+      "vedette": false
+    },
+    {
+      "slug": "ensembles-polo-pathe-o-127",
+      "nom": "Ensembles Polo Pathé'O",
+      "categorie": "homme",
+      "type": "Ensemble",
+      "matiere": "Coton",
+      "image": "/images/modeles/ensembles-polo-pathe-o-127.webp",
+      "vedette": false
+    }
+  ],
+  "slides": [
+    {
+      "image": "/images/slides/slide-01.webp",
+      "titre": "Bienvenue à la Maison Pathé'O",
+      "sousTitre": "Célébration des 50 ans au Burkina Faso",
+      "ordre": 0
+    },
+    {
+      "image": "/images/slides/slide-02.webp",
+      "titre": "Pathé'O, 50 ans de créations",
+      "sousTitre": "Un demi-siècle de gestes et de tissus",
+      "ordre": 1
+    },
+    {
+      "image": "/images/slides/slide-03.webp",
+      "titre": "Pathé'O, créateur africain de mode",
+      "sousTitre": "Depuis 1971, le fil d'une élégance",
+      "ordre": 2
+    },
+    {
+      "image": "/images/slides/slide-04.webp",
+      "titre": "Bienvenue à la Maison Pathé'O",
+      "sousTitre": "Célébration des 50 ans au Burkina Faso",
+      "ordre": 3
+    },
+    {
+      "image": "/images/slides/slide-05.webp",
+      "titre": "Pathé'O, 50 ans de créations",
+      "sousTitre": "Un demi-siècle de gestes et de tissus",
+      "ordre": 4
+    },
+    {
+      "image": "/images/slides/slide-06.webp",
+      "titre": "Pathé'O, créateur africain de mode",
+      "sousTitre": "Depuis 1971, le fil d'une élégance",
+      "ordre": 5
+    },
+    {
+      "image": "/images/slides/slide-07.webp",
+      "titre": "Bienvenue à la Maison Pathé'O",
+      "sousTitre": "Célébration des 50 ans au Burkina Faso",
+      "ordre": 6
+    },
+    {
+      "image": "/images/slides/slide-08.webp",
+      "titre": "Pathé'O, 50 ans de créations",
+      "sousTitre": "Un demi-siècle de gestes et de tissus",
+      "ordre": 7
+    }
+  ],
+  "personnalites": [
+    {
+      "nom": "Personnalité 01",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-01.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 0
+    },
+    {
+      "nom": "Personnalité 02",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-02.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 1
+    },
+    {
+      "nom": "Personnalité 03",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-03.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 2
+    },
+    {
+      "nom": "Personnalité 04",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-04.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 3
+    },
+    {
+      "nom": "Personnalité 05",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-05.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 4
+    },
+    {
+      "nom": "Personnalité 06",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-06.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 5
+    },
+    {
+      "nom": "Personnalité 07",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-07.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 6
+    },
+    {
+      "nom": "Personnalité 08",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-08.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 7
+    },
+    {
+      "nom": "Personnalité 09",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-09.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 8
+    },
+    {
+      "nom": "Personnalité 10",
+      "contexte": "Archives de la Maison",
+      "image": "/images/personnalites/personnalite-10.webp",
+      "credit": "Crédit à confirmer",
+      "ordre": 9
+    }
+  ]
+}
